@@ -1,0 +1,16 @@
+*.o
+*.out
+/source/echo/main
+/source/http/main
+/test/client
+/test/client[1-6]
+/test/server
+/test/tcp_srv
+/example/any
+/example/bind
+/example/eventfd
+/example/request
+/example/socket
+/example/test
+/example/timerfd
+/example/timewheel
